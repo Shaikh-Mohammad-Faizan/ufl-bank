@@ -1,0 +1,4 @@
+module.exports = {
+    TRAINING_TOKEN_PRICE: 5000000,
+    COMMUNITY_POINT_VALUE: 100000 // 1 CP = €100,000
+};
