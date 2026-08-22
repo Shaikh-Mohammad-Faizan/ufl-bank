@@ -3,7 +3,7 @@ const {
     EmbedBuilder
 } = require("discord.js");
 
-const Transaction = require("../../models/transaction");
+const Transaction = require("../../models/Transaction");
 const { formatMoney } = require("../../utils/formatMoney");
 
 module.exports = {
